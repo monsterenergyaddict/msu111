@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timeZone": "Europe/Moscow",
-  "updatedAt": "2026-11-27T15:15:48.936Z",
+  "updatedAt": "2026-11-30T07:30:21.698Z",
   "records": [
     {
       "id": "plaud:c9d3eac95b31b7878de5a0041cee1107",
@@ -4011,7 +4011,25 @@
       "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
       "topics": [],
       "lessonNumber": 5,
-      "updatedAt": "2026-11-27T15:15:48.936Z"
+      "updatedAt": "2026-11-27T15:15:48.936Z",
+      "recordingKey": "record:schedule:513dd25fb3302a54@msu-schedule"
+    },
+    {
+      "id": "schedule:d174e7a9a56cda13@msu-schedule",
+      "source": "schedule",
+      "scheduleUid": "d174e7a9a56cda13@msu-schedule",
+      "scheduledStartsAt": "2026-11-30T09:00:00+03:00",
+      "startedAt": "2026-11-30T09:00:00+03:00",
+      "durationSeconds": 5400,
+      "course": "Безопасность жизнедеятельности",
+      "courseType": "Сем",
+      "title": "Безопасность жизнедеятельности",
+      "instructor": "Сарин Дмитрий Петрович",
+      "status": "processing",
+      "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
+      "topics": [],
+      "lessonNumber": 1,
+      "updatedAt": "2026-11-30T07:30:21.698Z"
     }
   ]
 }
