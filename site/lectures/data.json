@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timeZone": "Europe/Moscow",
-  "updatedAt": "2026-12-01T07:30:17.891Z",
+  "updatedAt": "2026-12-01T09:15:17.998Z",
   "records": [
     {
       "id": "plaud:c9d3eac95b31b7878de5a0041cee1107",
@@ -4083,7 +4083,25 @@
       "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
       "topics": [],
       "lessonNumber": 1,
-      "updatedAt": "2026-12-01T07:30:17.891Z"
+      "updatedAt": "2026-12-01T07:30:17.891Z",
+      "recordingKey": "record:schedule:e726af4f42418b1d@msu-schedule"
+    },
+    {
+      "id": "schedule:89e5d09d4671295a@msu-schedule",
+      "source": "schedule",
+      "scheduleUid": "89e5d09d4671295a@msu-schedule",
+      "scheduledStartsAt": "2026-12-01T10:45:00+03:00",
+      "startedAt": "2026-12-01T10:45:00+03:00",
+      "durationSeconds": 5400,
+      "course": "Информатика",
+      "courseType": "Пз",
+      "title": "Информатика",
+      "instructor": "Петров Павел Андреевич",
+      "status": "processing",
+      "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
+      "topics": [],
+      "lessonNumber": 2,
+      "updatedAt": "2026-12-01T09:15:17.998Z"
     }
   ]
 }
