@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timeZone": "Europe/Moscow",
-  "updatedAt": "2026-12-02T15:15:54.448Z",
+  "updatedAt": "2026-12-03T07:30:55.227Z",
   "records": [
     {
       "id": "plaud:c9d3eac95b31b7878de5a0041cee1107",
@@ -4173,7 +4173,25 @@
       "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
       "topics": [],
       "lessonNumber": 5,
-      "updatedAt": "2026-12-02T15:15:54.448Z"
+      "updatedAt": "2026-12-02T15:15:54.448Z",
+      "recordingKey": "record:schedule:43b6e7fe161ddf6f@msu-schedule"
+    },
+    {
+      "id": "schedule:2dd3626446937cd7@msu-schedule",
+      "source": "schedule",
+      "scheduleUid": "2dd3626446937cd7@msu-schedule",
+      "scheduledStartsAt": "2026-12-03T09:00:00+03:00",
+      "startedAt": "2026-12-03T09:00:00+03:00",
+      "durationSeconds": 5400,
+      "course": "История мировой философии",
+      "courseType": "Лк",
+      "title": "История мировой философии",
+      "instructor": "Костикова Анна Анатольевна",
+      "status": "processing",
+      "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
+      "topics": [],
+      "lessonNumber": 1,
+      "updatedAt": "2026-12-03T07:30:55.227Z"
     }
   ]
 }
