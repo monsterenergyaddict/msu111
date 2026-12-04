@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timeZone": "Europe/Moscow",
-  "updatedAt": "2026-12-04T07:30:15.825Z",
+  "updatedAt": "2026-12-04T09:15:16.762Z",
   "records": [
     {
       "id": "plaud:c9d3eac95b31b7878de5a0041cee1107",
@@ -4245,7 +4245,25 @@
       "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
       "topics": [],
       "lessonNumber": 1,
-      "updatedAt": "2026-12-04T07:30:15.825Z"
+      "updatedAt": "2026-12-04T07:30:15.825Z",
+      "recordingKey": "record:schedule:e30e3ddb2a662dfe@msu-schedule"
+    },
+    {
+      "id": "schedule:7ee70a82061147e8@msu-schedule",
+      "source": "schedule",
+      "scheduleUid": "7ee70a82061147e8@msu-schedule",
+      "scheduledStartsAt": "2026-12-04T10:45:00+03:00",
+      "startedAt": "2026-12-04T10:45:00+03:00",
+      "durationSeconds": 5400,
+      "course": "Логика",
+      "courseType": "Сем",
+      "title": "Логика",
+      "instructor": "Григорьев Олег Михайлович",
+      "status": "processing",
+      "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
+      "topics": [],
+      "lessonNumber": 2,
+      "updatedAt": "2026-12-04T09:15:16.762Z"
     }
   ]
 }
