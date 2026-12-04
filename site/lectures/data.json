@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timeZone": "Europe/Moscow",
-  "updatedAt": "2026-12-04T09:15:16.762Z",
+  "updatedAt": "2026-12-04T11:15:16.758Z",
   "records": [
     {
       "id": "plaud:c9d3eac95b31b7878de5a0041cee1107",
@@ -4263,7 +4263,25 @@
       "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
       "topics": [],
       "lessonNumber": 2,
-      "updatedAt": "2026-12-04T09:15:16.762Z"
+      "updatedAt": "2026-12-04T09:15:16.762Z",
+      "recordingKey": "record:schedule:7ee70a82061147e8@msu-schedule"
+    },
+    {
+      "id": "schedule:e0b89cac976f51e8@msu-schedule",
+      "source": "schedule",
+      "scheduleUid": "e0b89cac976f51e8@msu-schedule",
+      "scheduledStartsAt": "2026-12-04T12:40:00+03:00",
+      "startedAt": "2026-12-04T12:40:00+03:00",
+      "durationSeconds": 5400,
+      "course": "Физическая культура",
+      "courseType": "Лб",
+      "title": "Физическая культура",
+      "instructor": "",
+      "status": "processing",
+      "summary": "Занятие добавлено из расписания. Добавь ссылку на запись Plaud, когда она появится.",
+      "topics": [],
+      "lessonNumber": 3,
+      "updatedAt": "2026-12-04T11:15:16.758Z"
     }
   ]
 }
