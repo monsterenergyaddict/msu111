@@ -5627,32 +5627,44 @@ CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d5cca763b3e555@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261222T090000
 DTEND;TZID=Europe/Moscow:20261222T103000
-SUMMARY:История России[Сем]
+SUMMARY:История России[Зач]
 DESCRIPTION:ауд. г354it\nНестерова Ксения Алексан
  дровна
+LOCATION:ауд. г354it
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:e218ea8dab133fd6@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261222T104500
 DTEND;TZID=Europe/Moscow:20261222T121500
-SUMMARY:Информатика[Пз]
+SUMMARY:Информатика[Зач]
 DESCRIPTION:ауд. Г340Комп\nПетров Павел Андрееви
  ч
+LOCATION:ауд. Г340Комп
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:c01a602317cb2b76@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261223T090000
 DTEND;TZID=Europe/Moscow:20261223T103000
-SUMMARY:История мировой литературы[Сем]
+SUMMARY:История мировой литературы[Зач]
 DESCRIPTION:ауд. Е317it\nКарпухина Светлана Павло
  вна
+LOCATION:ауд. Е317it
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
@@ -5666,11 +5678,15 @@ CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:b99289904f63a280@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261223T124000
 DTEND;TZID=Europe/Moscow:20261223T141000
-SUMMARY:Физическая культура[Лб]
-DESCRIPTION:ауд. Вирт.
+SUMMARY:Физическая культура[Зач]
+DESCRIPTION:ауд. С/база
+LOCATION:ауд. С/база
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
@@ -5711,62 +5727,86 @@ CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:42a0238c40153d80@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
-DESCRIPTION:ауд. г259it*\nСв(АнглЯз)26-2\nСергиенко П
- олина Игоревна
+SUMMARY:Английский язык[Зач]
+DESCRIPTION:ауд. г553\nСв(АнглЯз)26-2\nКриштоф Елен
+ а Михайловна
+LOCATION:ауд. г553
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:8cec4e2cd991dc24@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
-DESCRIPTION:ауд. г264it*\nСв(АнглЯз)26-1\nПерцев Евге
- ний Михайлович
+SUMMARY:Английский язык[Зач]
+DESCRIPTION:ауд. А306\nСв(АнглЯз)26-1\nПерцев Евген
+ ий Михайлович
+LOCATION:ауд. А306
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:f65bf3815193d582@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
-DESCRIPTION:ауд. г265it*\nСв(АнглЯз)26-5\nБережных Ел
+SUMMARY:Английский язык[Зач]
+DESCRIPTION:ауд. г239it\nСв(АнглЯз)26-5\nБережных Ел
  ена Юрьевна
+LOCATION:ауд. г239it
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:bda0a97e8d383def@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
-DESCRIPTION:ауд. г266it*\nСв(АнглЯз)26-6\nДзгоева Оль
- га Муратовна
+SUMMARY:Английский язык[Зач]
+DESCRIPTION:ауд. е360\nСв(АнглЯз)26-6\nДзгоева Ольг
+ а Муратовна
+LOCATION:ауд. е360
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:b09a5f6cd1b1f806@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
-DESCRIPTION:ауд. г267it*\nСв(АнглЯз)26-4\nЕгорова Еле
+SUMMARY:Английский язык[Зач]
+DESCRIPTION:ауд. г504it\nСв(АнглЯз)26-4\nЕгорова Еле
  на Геннадьевна
+LOCATION:ауд. г504it
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:3085af3de8df81e5@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Английский язык[Лб]
+SUMMARY:Английский язык[Зач]
 DESCRIPTION:ауд. г354it\nСв(АнглЯз)26-3\nМурза Алекс
  андра Борисовна
+LOCATION:ауд. г354it
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
@@ -5789,29 +5829,43 @@ CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:b6ea8fbd88d57449@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Немецкий язык[Лб]
+SUMMARY:Немецкий язык[Зач]
 DESCRIPTION:ауд. г559\nСв(НемЯз)26-1
+LOCATION:ауд. г559
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:05f46f3350da6dea@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Французский язык[Лб]
-DESCRIPTION:ауд. г319\nСв(ФрЯз)26-2
+SUMMARY:Французский язык[Зач]
+DESCRIPTION:ауд. г$$319\nСв(ФрЯз)26-2\nЕсина Юлия Гри
+ горьевна
+LOCATION:ауд. г$$319
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:1675c9e54718a444@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T123000
 DTEND;TZID=Europe/Moscow:20261224T140000
-SUMMARY:Французский язык[Лб]
-DESCRIPTION:ауд. г552\nСв(ФрЯз)26-1
+SUMMARY:Французский язык[Зач]
+DESCRIPTION:ауд. г552\nСв(ФрЯз)26-1\nАфинская Зоя Ни
+ колаевна
+LOCATION:ауд. г552
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
@@ -5844,29 +5898,43 @@ CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9cce9a751c8d09@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261225T150000
 DTEND;TZID=Europe/Moscow:20261225T163000
-SUMMARY:двОсновы работы с информацией[Лк]
-DESCRIPTION:ауд. В2\nКостикова Анна Анатольевна
+SUMMARY:двОсновы работы с информацией[Зач]
+DESCRIPTION:ауд. В1\nКостикова Анна Анатольевна
+LOCATION:ауд. В1
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:d14eb52b259fce68@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261225T164500
 DTEND;TZID=Europe/Moscow:20261225T181500
-SUMMARY:двОсновы работы с информацией[Лк]
-DESCRIPTION:ауд. В2\nКостикова Анна Анатольевна
+SUMMARY:Введение в коммуникационные специал
+ ьности[Зач]
+DESCRIPTION:ауд. В1\nПрокудина Елена Константин
+ овна
+LOCATION:ауд. В1
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
 UID:881f9033acdefeb5@msu-schedule
-DTSTAMP:20260904T121355Z
+DTSTAMP:20261208T070209Z
+LAST-MODIFIED:20261208T070209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261228T090000
 DTEND;TZID=Europe/Moscow:20261228T103000
-SUMMARY:Безопасность жизнедеятельности[Сем]
-DESCRIPTION:ауд. г344it
+SUMMARY:Безопасность жизнедеятельности[Зач]
+DESCRIPTION:ауд. е360\nСарин Дмитрий Петрович
+LOCATION:ауд. е360
+URL:https://cacs.philos.msu.ru/time-table/group?type=1
 CATEGORIES:Университет
 END:VEVENT
 BEGIN:VEVENT
